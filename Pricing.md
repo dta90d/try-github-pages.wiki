@@ -1,7 +1,3 @@
-A one-time **deployment fee** applies to initialize your dedicated service.
-
----
-
 ## **Service Deployment Fee**  
 **5.00 TON** (one-time)  
 
@@ -9,10 +5,6 @@ A one-time **deployment fee** applies to initialize your dedicated service.
 - 🛠 **Smart Contract Deployment**: Your personal VRF service requires a dedicated smart contract deployed to the TON blockchain.  
 - ⛽ **Covers Blockchain Costs**: This fee includes gas and infrastructure for contract setup and testing.  
 - 🔒 **No Hidden Fees**: Transparent upfront cost — no surprises later.  
-
----
-
-Choose the plan that best fits your needs.
 
 ---
 
