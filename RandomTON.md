@@ -1,5 +1,3 @@
-# RandomTON Service Documentation
-
 ## Overview
 RandomTON is a service on the TON Blockchain, enabling smart contracts to request cryptographically secure randomness via Verifiable Random Function (VRF). The system consists of three core components:
 
