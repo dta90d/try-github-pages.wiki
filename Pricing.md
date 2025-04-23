@@ -2,9 +2,9 @@
 **5.00 TON** (one-time)  
 
 ### Why is this needed?
-- 🛠 **Smart Contract Deployment**: Your personal VRF service requires a dedicated smart contract deployed to the TON blockchain.  
-- ⛽ **Covers Blockchain Costs**: This fee includes gas and infrastructure for contract setup and testing.  
-- 🔒 **No Hidden Fees**: Transparent upfront cost — no surprises later.  
+- 🛠 **Smart Contract Deployment**: Your personal ECVRF service requires a dedicated smart contract deployed to the TON blockchain.  
+- ⛽ **Covers Maintenance Costs**: This fee includes gas and infrastructure for contract setup and maintenance.  
+- 🔒 **Infrastructure Bloat Protection**: Protects the system from the bloat of infrastructure, ensuring real customers will receive randomness as quickly as possible.  
 
 ---
 
@@ -31,7 +31,7 @@ Pre-purchase requests at reduced rates:
    - Save **2.5 TON** on 100 requests vs. pay-as-you-go  
    - Save **20 TON** on 500 requests vs. pay-as-you-go  
    - Save **60 TON** on 1000 requests vs. pay-as-you-go  
-3. Pre-paid requests never expire*  
+3. Pre-paid requests never expire  
 4. Automatic deduction from your balance  
 
 ---
