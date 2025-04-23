@@ -1,5 +1,3 @@
-# Pricing
-
 A one-time **deployment fee** applies to initialize your dedicated service.
 
 ---
